@@ -3,7 +3,7 @@ Welcome to the wiki for the Sundered Reality RPG server. This is wiki will provi
 ## Pages
 * Phenomenon
 * Lore
-* Mobs
+* [Mobs](https://github.com/DragonsAscent/SunderedReality/wiki/Mobs)
 * Locations
 * Classes
 * Mechanics
