@@ -1,0 +1,8 @@
+## Things to look out for
+On your first day in the world you'll notice that this is not a normal Minecraft server. There are *many* custom mobs and many of said mobs can influence the world around them as well as how players make homes to take shelter from said mobs. You'll want to always be aware of your surroundings as some mobs, like the guarding and roaming hands, make absolutely no noise when coming after you. You will likely only notice them once it is too late. Mobs like the banished ones however will be able to be heard from 40 blocks away and easily detectable.
+
+## What is that
+The world is filled with mobs like fairies, butterflies, dragonflies, and more. Not all mobs are there to harm you and you do not have to kill everything you see. Fairies can be bottled to achieve various effects such as mana regeneration, health regeneration, luck for a duration, and more while mobs like dragonflies and butterflies give a bit more life to the world.
+
+## A dark descent
+The world will occasionally have holes which are called "grottos". A grotto is a small cave like area that has been sealed off for sometimes decades and has now suddenly opened again revealing everything left inside of it. Each grotto generates different from the last and each grotto is an *instance* which means that it is unique for the player(s) who enter the grotto until they leave. Upon leaving, the grotto will be destroyed and everything in it will be removed.
